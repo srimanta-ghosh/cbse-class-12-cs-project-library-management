@@ -82,6 +82,7 @@ See [`sample_output.txt`](library_management/sample_output.txt) for a full sampl
 * [Class 12 Computer Science notes](https://csip12.in/notes/class-12-computer-science)
 * [Class 12 CS important programs](https://csip12.in/programs/class-12-computer-science)
 * [Online MySQL practice lab](https://csip12.in/sql-lab) · [Online Python compiler](https://csip12.in/compiler)
+* [IP project: Student Result Analysis (Pandas + Matplotlib)](https://github.com/srimanta-ghosh/cbse-class-12-ip-project-student-result-analysis)
 * [More Class 12 Python, Pandas & SQL programs](https://github.com/srimanta-ghosh/cbse-class-12-cs-ip-python-sql)
 
 ## License
