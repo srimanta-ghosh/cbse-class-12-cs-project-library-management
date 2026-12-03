@@ -1,0 +1,191 @@
+MySQL host [localhost]: localhost
+MySQL user [root]: root
+MySQL password: (typed, not shown)
+Connected to database library_db
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+ 1 . Add book
+ 2 . View all books
+ 3 . Search book
+ 4 . Update copies
+ 5 . Delete book
+ 6 . Add member
+ 7 . View members
+ 8 . Issue book
+ 9 . Return book
+10 . Books currently issued
+11 . Overdue report
+12 . Category-wise report
+13 . Fine report
+ 0 . Exit
+Enter your choice: 2
+ID | Title | Author | Category | Copies
+------------------------------------------------------------
+101 | Wings of Fire | A P J Abdul Kalam | Biography | 2
+102 | The Story of My Experiments | M K Gandhi | Biography | 2
+103 | Godan | Premchand | Fiction | 2
+104 | Malgudi Days | R K Narayan | Fiction | 4
+105 | Python Basics | CSIP12 | Computer | 5
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+ 1 . Add book
+ 2 . View all books
+ 3 . Search book
+ 4 . Update copies
+ 5 . Delete book
+ 6 . Add member
+ 7 . View members
+ 8 . Issue book
+ 9 . Return book
+10 . Books currently issued
+11 . Overdue report
+12 . Category-wise report
+13 . Fine report
+ 0 . Exit
+Enter your choice: 6
+Member ID: 4
+Name: Neha Roy
+Class & section (e.g. 12-A): 12-A
+Phone (10 digits): 9800000004
+Member added.
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+ 1 . Add book
+ 2 . View all books
+ 3 . Search book
+ 4 . Update copies
+ 5 . Delete book
+ 6 . Add member
+ 7 . View members
+ 8 . Issue book
+ 9 . Return book
+10 . Books currently issued
+11 . Overdue report
+12 . Category-wise report
+13 . Fine report
+ 0 . Exit
+Enter your choice: 8
+Book ID: 104
+Member ID: 4
+Malgudi Days issued to Neha Roy - return by 2026-12-17
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+ 1 . Add book
+ 2 . View all books
+ 3 . Search book
+ 4 . Update copies
+ 5 . Delete book
+ 6 . Add member
+ 7 . View members
+ 8 . Issue book
+ 9 . Return book
+10 . Books currently issued
+11 . Overdue report
+12 . Category-wise report
+13 . Fine report
+ 0 . Exit
+Enter your choice: 10
+Issue | Title | Member | Issued | Due
+------------------------------------------------------------
+2 | Wings of Fire | Diya Sen | 2026-11-01 | 2026-11-15
+3 | Malgudi Days | Neha Roy | 2026-12-03 | 2026-12-17
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+ 1 . Add book
+ 2 . View all books
+ 3 . Search book
+ 4 . Update copies
+ 5 . Delete book
+ 6 . Add member
+ 7 . View members
+ 8 . Issue book
+ 9 . Return book
+10 . Books currently issued
+11 . Overdue report
+12 . Category-wise report
+13 . Fine report
+ 0 . Exit
+Enter your choice: 11
+Issue | Title | Member | Due | Days late
+------------------------------------------------------------
+2 | Wings of Fire | Diya Sen | 2026-11-15 | 18
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+ 1 . Add book
+ 2 . View all books
+ 3 . Search book
+ 4 . Update copies
+ 5 . Delete book
+ 6 . Add member
+ 7 . View members
+ 8 . Issue book
+ 9 . Return book
+10 . Books currently issued
+11 . Overdue report
+12 . Category-wise report
+13 . Fine report
+ 0 . Exit
+Enter your choice: 9
+Issue ID: 2
+Book returned. Fine: Rs 36
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+ 1 . Add book
+ 2 . View all books
+ 3 . Search book
+ 4 . Update copies
+ 5 . Delete book
+ 6 . Add member
+ 7 . View members
+ 8 . Issue book
+ 9 . Return book
+10 . Books currently issued
+11 . Overdue report
+12 . Category-wise report
+13 . Fine report
+ 0 . Exit
+Enter your choice: 12
+Category | Titles | Copies on shelf
+------------------------------------------------------------
+Biography | 2 | 5
+Computer | 1 | 5
+Fiction | 2 | 5
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+ 1 . Add book
+ 2 . View all books
+ 3 . Search book
+ 4 . Update copies
+ 5 . Delete book
+ 6 . Add member
+ 7 . View members
+ 8 . Issue book
+ 9 . Return book
+10 . Books currently issued
+11 . Overdue report
+12 . Category-wise report
+13 . Fine report
+ 0 . Exit
+Enter your choice: 13
+Member | Total fine (Rs)
+------------------------------------------------------------
+Aarav Sharma | 10
+Diya Sen | 36
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+ 1 . Add book
+ 2 . View all books
+ 3 . Search book
+ 4 . Update copies
+ 5 . Delete book
+ 6 . Add member
+ 7 . View members
+ 8 . Issue book
+ 9 . Return book
+10 . Books currently issued
+11 . Overdue report
+12 . Category-wise report
+13 . Fine report
+ 0 . Exit
+Enter your choice: 0
+Thank you!
